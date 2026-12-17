@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import { ReportViewer } from "./report/ReportViewer";
 
 /**
  * WriteUp — example audit, as it appears in the app.
@@ -16,6 +17,9 @@ import React, { useState } from "react";
  * the figures read for it, and the totals checks fold. Unlike the app, it
  * starts open with one unit expanded, so a visitor sees the detail at once. Removed: rename, mark-as-fixed, copy,
  * PDF, "Report order" (these need a live report behind them).
+ *
+ * Website additions: `afterChecklist` (6 Nov 2026) and `report` (17 Dec 2026),
+ * which puts the report beside the findings as the app's report view does.
  */
 
 export type Severity = "critical" | "warning" | "suggestion";
@@ -387,16 +391,65 @@ const SchedulePanel: React.FC<{ data: ExampleSchedule; defaultOpen?: boolean }> 
 };
 
 // ── The results view ────────────────────────────────────────────────────────
-// Website addition (6 Nov 2026): `afterChecklist` draws a panel under the Red
-// Book checklist, where the app shows the comparables panel. The rest of this
-// file is the pack's copy, unchanged.
-export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: boolean; scheduleOpen?: boolean; afterChecklist?: React.ReactNode }> = ({ data, complianceOpen = false, scheduleOpen = true, afterChecklist }) => {
+// Website additions: `afterChecklist` draws a panel under the Red Book
+// checklist, where the app shows the comparables panel (6 Nov 2026). `report`
+// is the report itself, shown beside the findings (17 Dec 2026): choosing a
+// finding outlines its passage, and clicking a passage chooses its finding.
+// The rest of this file is the pack's copy, unchanged.
+const WIDE = "(min-width: 1024px)";
+export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: boolean; scheduleOpen?: boolean; afterChecklist?: React.ReactNode; report?: React.ReactNode }> = ({ data, complianceOpen = false, scheduleOpen = true, afterChecklist, report }) => {
   const [filter, setFilter] = useState<"all" | Severity>("all");
   const [selected, setSelected] = useState<string | null>(null);
   const issues = filter === "all" ? data.issues : data.issues.filter((i) => i.severity === filter);
 
+  // "auto": beside the findings on a wide screen, hidden on a narrow one
+  // (report-view.css), until the visitor says otherwise.
+  const [pane, setPane] = useState<"auto" | "open" | "closed">("auto");
+  const [share, setShare] = useState(48);
+  const split = useRef<HTMLDivElement>(null);
+  const paneShowing = () => pane === "open" || (pane === "auto" && window.matchMedia(WIDE).matches);
+  // Where one pane shows at a time, start at the top of the one just shown.
+  const toTop = () => { if (!window.matchMedia(WIDE).matches) requestAnimationFrame(() => split.current?.scrollIntoView({ block: "start", behavior: "instant" })); };
+  const showReport = () => { setPane("open"); toTop(); };
+  // Back from the report on a phone: to the finding that was being read.
+  const returning = useRef(false);
+  const hideReport = () => { returning.current = !window.matchMedia(WIDE).matches; setPane("closed"); };
+  useEffect(() => {
+    if (pane !== "closed" || !returning.current) return;
+    returning.current = false;
+    const row = selected ? document.getElementById(`finding-${selected}`) : null;
+    (row ?? split.current)?.scrollIntoView({ block: "start", behavior: "instant" });
+  }, [pane, selected]);
+  // Chosen from the report: the list follows, if the finding is off the screen.
+  const selectFromReport = useCallback((id: string) => {
+    setFilter((f) => (f === "all" || data.issues.find((i) => i.id === id)?.severity === f ? f : "all"));
+    setSelected(id);
+    requestAnimationFrame(() => {
+      const row = document.getElementById(`finding-${id}`);
+      const r = row?.getBoundingClientRect();
+      if (!row || !r || !r.height || (r.top >= 72 && r.bottom <= window.innerHeight)) return;
+      window.scrollTo({ top: window.scrollY + r.top - 96, behavior: "auto" });
+    });
+  }, [data.issues]);
+  const drag = (e: React.PointerEvent) => {
+    const box = split.current?.getBoundingClientRect();
+    if (!box) return;
+    e.preventDefault();
+    const move = (ev: PointerEvent) => setShare(Math.max(34, Math.min(62, ((box.right - ev.clientX) / box.width) * 100)));
+    const up = () => { window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", up); document.body.style.userSelect = ""; };
+    document.body.style.userSelect = "none";
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up);
+  };
+  const nudge = (e: React.KeyboardEvent) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    setShare((v) => Math.max(34, Math.min(62, v + (e.key === "ArrowLeft" ? 3 : -3))));
+  };
+
   return (
-    <div className="flex flex-col bg-slate-50 rounded-2xl overflow-hidden border border-slate-200">
+    <div className="flex flex-col bg-slate-50 rounded-2xl overflow-clip border border-slate-200">
       {data.notice && (
         <div className="px-4 py-2.5 bg-amber-50 border-b border-amber-200 text-sm text-amber-900">
           {/* The first sentence in bold: "Hypothetical example audit." */}
@@ -410,6 +463,12 @@ export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: b
         <button onClick={() => setFilter("critical")} className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-2 ${filter === "critical" ? "bg-red-500 text-white" : "text-red-600 hover:bg-red-50"}`}><span className="w-2 h-2 rounded-full bg-current" />Critical {data.summary.critical}</button>
         <button onClick={() => setFilter("warning")} className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-2 ${filter === "warning" ? "bg-amber-500 text-white" : "text-amber-600 hover:bg-amber-50"}`}><span className="w-2 h-2 rounded-full bg-current" />Warnings {data.summary.warning}</button>
         <button onClick={() => setFilter("suggestion")} className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-2 ${filter === "suggestion" ? "bg-blue-500 text-white" : "text-blue-600 hover:bg-blue-50"}`}><span className="w-2 h-2 rounded-full bg-current" />Suggestions {data.summary.suggestion}</button>
+        {report && (
+          <button onClick={() => (paneShowing() ? hideReport() : showReport())} data-report={pane} className="ra-toggle ml-auto px-3 py-1.5 rounded-md text-[13px] font-medium transition-colors flex items-center gap-1.5 border bg-white text-[#2c7a7b] border-[#c4dadb] hover:bg-[#f0f7f7]">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5" aria-hidden><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6M8 13h8M8 17h5" /></svg>
+            <span className="ra-show-closed">Show report</span><span className="ra-hide">Hide report</span>
+          </button>
+        )}
       </div>
 
       {/* Title bar */}
@@ -417,8 +476,9 @@ export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: b
         <h2 className="text-lg font-semibold text-slate-800">{data.title}</h2>
       </div>
 
-      {/* Panels + findings */}
-      <div className="p-3 sm:p-6">
+      {/* Panels + findings, with the report beside them */}
+      <div ref={split} className="ra scroll-mt-16" data-report={report ? pane : "closed"} style={{ "--ra-share": `${share}%` } as React.CSSProperties}>
+      <div className="ra-findings p-3 sm:p-6">
         {data.schedule && <SchedulePanel data={data.schedule} defaultOpen={scheduleOpen} />}
         <CompliancePanel data={data.compliance} defaultOpen={complianceOpen} />
         {afterChecklist}
@@ -428,7 +488,7 @@ export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: b
               const config = severityConfig[issue.severity];
               const isSelected = selected === issue.id;
               return (
-                <div key={issue.id} className={`relative p-6 cursor-pointer transition-all ${isSelected ? "bg-slate-100" : "hover:bg-slate-50"}`} onClick={() => setSelected(isSelected ? null : issue.id)}>
+                <div key={issue.id} id={`finding-${issue.id}`} className={`relative scroll-mt-20 p-6 cursor-pointer transition-all ${isSelected ? "bg-slate-100" : "hover:bg-slate-50"}`} onClick={() => setSelected(isSelected ? null : issue.id)}>
                   <div className="flex items-start gap-4">
                     <div className={`w-3 h-3 rounded-full ${config.dot} mt-1.5 shrink-0`} />
                     <div className="flex-1 min-w-0">
@@ -461,6 +521,9 @@ export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: b
                           {isSelected && <div className="text-xs text-slate-500 italic pt-2 border-t border-slate-100">{issue.explanation}</div>}
                         </>
                       )}
+                      {isSelected && report && (
+                        <button onClick={(e) => { e.stopPropagation(); showReport(); }} className="ra-in-report mt-3 inline-flex px-3 py-1.5 rounded-md text-[13px] font-medium border bg-white text-[#2c7a7b] border-[#c4dadb] hover:bg-[#f0f7f7]">See it in the report</button>
+                      )}
                     </div>
                   </div>
                   {!isSelected && (
@@ -473,6 +536,15 @@ export const ExampleAudit: React.FC<{ data: ExampleAuditData; complianceOpen?: b
             })}
           </div>
         </div>
+      </div>
+      {report && (
+        <div className="ra-report">
+          <div className="ra-divider" role="separator" aria-orientation="vertical" aria-label="Resize the findings and the report" tabIndex={0} onPointerDown={drag} onKeyDown={nudge}><span /></div>
+          <div className="ra-pin">
+            <ReportViewer issues={data.issues} ordered={issues} selected={selected} onSelect={selectFromReport} onBack={hideReport}>{report}</ReportViewer>
+          </div>
+        </div>
+      )}
       </div>
     </div>
   );

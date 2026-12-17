@@ -51,7 +51,7 @@ export default function ExampleAuditPage() {
     <>
       <Nav />
       <main className="flex-1">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-8 pt-12 sm:pt-16 pb-20 sm:pb-24">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-8 pt-12 sm:pt-16 pb-20 sm:pb-24">
           <header className="mb-8 sm:mb-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
               <h1 className="font-sans font-semibold text-[30px] sm:text-[40px] leading-[1.1] tracking-[-0.025em] text-ink mb-4">
@@ -59,8 +59,9 @@ export default function ExampleAuditPage() {
               </h1>
               <p className="text-[16px] sm:text-[17px] leading-[1.6] text-slate-700 max-w-[62ch]">
                 A hypothetical lender valuation of a mixed-use building,
-                audited by WriteUp. Click a unit or a finding to see the
-                detail.
+                audited by WriteUp. Click a finding to see it outlined in the
+                report, or click a passage in the report to see what was
+                found.
               </p>
             </div>
             <div className="shrink-0">

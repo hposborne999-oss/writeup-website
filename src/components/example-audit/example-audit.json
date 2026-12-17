@@ -1,6 +1,6 @@
 {
   "notice": "Hypothetical example audit. The property, people, firms and figures are all invented.",
-  "title": "Kestrel House, Northampton",
+  "title": "Kestrel House, Kelderbridge",
   "summary": {
     "total": 22,
     "critical": 9,
@@ -12,59 +12,59 @@
       "id": "lenderdemo-1",
       "severity": "critical",
       "category": "Consistency",
-      "section": "10.0 VALUATIONS AND VALUATION METHODOLOGY",
-      "page": "",
+      "section": "9.0 VALUATION",
+      "page": "11",
       "original": "£1,750,000 (One Million, Seven Hundred and Fifty Thousand Pounds)",
       "corrected": "£1,850,000 (One Million, Eight Hundred and Fifty Thousand Pounds)",
-      "explanation": "The signed valuation statement in section 10 gives £1,750,000, in figures and in words; the Executive Summary, the yield analysis and the valuation in Appendix 2 all give £1,850,000. The signed figure looks left over from an earlier draft, and it is the one figure the lender relies on. Please confirm which is correct.",
+      "explanation": "The signed valuation statement in section 9 gives £1,750,000, in figures and in words; the Summary, the yield analysis and the workings in Appendix B all give £1,850,000. The signed figure looks left over from an earlier draft, and it is the one figure the lender relies on. Please confirm which is correct.",
       "source": "schedule"
     },
     {
       "id": "lenderdemo-2",
       "severity": "critical",
       "category": "Consistency",
-      "section": "1.0 EXECUTIVE SUMMARY",
-      "page": "",
-      "original": "We are of the opinion that the Property is not suitable security for secured lending purposes, subject to the comments made within this report.",
-      "corrected": "We are of the opinion that the Property is suitable security for secured lending purposes, subject to the comments made within this report.",
-      "explanation": "The Executive Summary says the Property is not suitable security; section 11 (Suitability as Loan Security) concludes that it is. One of them is wrong, and the lender reads the summary first."
+      "section": "1.0 SUMMARY",
+      "page": "3",
+      "original": "In our view the Property does not offer suitable security for the proposed loan, on the terms set out in this report.",
+      "corrected": "In our view the Property offers suitable security for the proposed loan, on the terms set out in this report.",
+      "explanation": "The Summary says the Property does not offer suitable security; section 10 (Security for the Loan) concludes that it does. One of them is wrong, and the lender reads the summary first."
     },
     {
       "id": "lenderdemo-3",
       "severity": "critical",
       "category": "Consistency",
-      "section": "9.0 VALUATION COMMENTARY",
-      "page": "",
-      "original": "Our valuation reflects a net initial yield of 8.50%, having regard to the contracted income of £168,000 per annum.",
-      "corrected": "Our valuation reflects a net initial yield of 8.50%, having regard to the contracted income of £168,000 per annum.",
-      "explanation": "The £168,000 includes £24,000 from Unit B. That lease has not been signed, does not start until 1 November 2026 (after the valuation date), and is to Kestrel Kitchen Limited, which shares a director with the Borrower. A lender would normally expect income like this to be left out, or flagged clearly, because it is not yet secure and may not be on arm's-length terms. Without it the income is £144,000, and at the same 8.50% yield the value would be about £1,586,000, some £264,000 lower. Should Unit B be valued as vacant, or should the report tell the lender plainly that the yield depends on this lease?"
+      "section": "8.0 VALUATION REASONING",
+      "page": "10",
+      "original": "At the value reported, the contracted income of £168,000 per annum shows a net initial yield of 8.50%.",
+      "corrected": "At the value reported, the contracted income of £168,000 per annum shows a net initial yield of 8.50%.",
+      "explanation": "The £168,000 includes £24,000 from Unit B. That lease has not been signed, does not start until 1 November 2026 (after the valuation date), and is to Teaselbrook Kitchen Limited, which shares a director with the Borrower. A lender would normally expect income like this to be left out, or flagged clearly, because it is not yet secure and may not be on arm's-length terms. Without it the income is £144,000, and at the same 8.50% yield the value would be about £1,586,000, some £264,000 lower. Should Unit B be valued as vacant, or should the report tell the lender plainly that the yield depends on this lease?"
     },
     {
       "id": "lenderdemo-4",
       "severity": "critical",
       "category": "Consistency",
-      "section": "10.0 VALUATIONS AND VALUATION METHODOLOGY",
-      "page": "",
-      "original": "Our opinion of Market Rent for Unit C is based on £625 per room per calendar month across 14 lettable rooms, on the terms of an assured shorthold tenancy for 12 months.",
-      "corrected": "Our opinion of Market Rent for Unit C is based on £625 per room per calendar month across 14 lettable rooms, on the terms of an assured shorthold tenancy for 12 months.",
+      "section": "9.0 VALUATION",
+      "page": "10",
+      "original": "We have taken the Market Rent of Unit C at £625 per room per calendar month across 14 lettable rooms, let on 12-month tenancies.",
+      "corrected": "We have taken the Market Rent of Unit C at £625 per room per calendar month across 14 lettable rooms, let on 12-month tenancies.",
       "explanation": "The Market Rent for Unit C is built on 14 lettable rooms, but the HMO licence quoted in section 6 permits 12. At £625 per room per month, 12 rooms gives £90,000 a year, not £105,000: £15,000 a year less, and it is the rent the valuation capitalises when the lease ends in 2029. Which room count is right?"
     },
     {
       "id": "lenderdemo-5",
       "severity": "critical",
       "category": "Compliance",
-      "section": "2.0 TERMS OF INSTRUCTION",
-      "page": "",
-      "original": "HMO licence (West Northamptonshire Council) – provided",
-      "corrected": "HMO licence (West Northamptonshire Council) – expired 14 August 2026; renewal application pending",
-      "explanation": "Sources of Information lists the HMO licence as provided, but section 6 says it expired on 14 August 2026 and no licence was in place at the valuation date. The upper floors are 12 rooms let as an HMO, so the lapse affects the operator's lease and 46% of the income. It should be stated in the summary and the Key Issues, with the assumption the valuation makes about renewal."
+      "section": "2.0 INSTRUCTIONS AND BASIS",
+      "page": "5",
+      "original": "HMO licence (Kelderbridge Borough Council) – provided",
+      "corrected": "HMO licence (Kelderbridge Borough Council) – expired 14 August 2026; renewal application pending",
+      "explanation": "The list of what was relied on in section 2 gives the HMO licence as provided, but section 6 says it expired on 14 August 2026 and no licence was in place at the valuation date. The upper floors are 12 rooms let as an HMO, so the lapse affects the operator's lease and 46% of the income. It should be stated in the Summary and the \"Points to resolve\" box, with the assumption the valuation makes about renewal."
     },
     {
       "id": "lenderdemo-6",
       "severity": "critical",
       "category": "Clarity",
-      "section": "1.0 EXECUTIVE SUMMARY",
-      "page": "",
+      "section": "1.0 SUMMARY",
+      "page": "3",
       "original": "[AV note: MV at last instruction (March 2025) was £2,100,000 – check movement before issue]",
       "corrected": "[AV note: MV at last instruction (March 2025) was £2,100,000 – check movement before issue]",
       "explanation": "An internal drafting note is still in the report, and it gives a previous Market Value of £2,100,000, £250,000 above this valuation. It needs to come out before issue, and the lender may ask about the fall."
@@ -73,49 +73,49 @@
       "id": "lenderdemo-7",
       "severity": "critical",
       "category": "Compliance",
-      "section": "2.0 TERMS OF INSTRUCTION",
-      "page": "",
-      "original": "This Report and Valuation has been checked by A. Valuer MRICS, Director, Example Firm LLP, and a member of the RICS Valuer Registration Scheme.",
-      "corrected": "This Report and Valuation has been checked by [name of checking valuer], [position], Example Firm LLP, and a member of the RICS Valuer Registration Scheme.",
-      "explanation": "The report names A. Valuer, the signing valuer, as the person who checked it, and the signature block in section 12 still reads \"[Name of Checking Valuer]\" and \"[Position]\". The checking valuer needs to be named in both places."
+      "section": "2.0 INSTRUCTIONS AND BASIS",
+      "page": "5",
+      "original": "The report and the valuation were checked before issue by A. Valuer MRICS, Director, Example Firm LLP.",
+      "corrected": "The report and the valuation were checked before issue by [name of checking valuer], [position], Example Firm LLP.",
+      "explanation": "The report names A. Valuer, the signing valuer, as the person who checked it, and the signature block in section 11 still reads \"[Name of checking valuer]\" and \"[Position]\". The checking valuer needs to be named in both places."
     },
     {
       "id": "lenderdemo-8",
       "severity": "critical",
       "category": "Consistency",
-      "section": "9.0 VALUATION COMMENTARY",
-      "page": "",
-      "original": "The upper floors are let to Northgate Living Limited on a five-year lease from January 2025 at an annual rent of £75,000, fixed for the term.",
-      "corrected": "The upper floors are let to Northgate Living Limited on a five-year lease from January 2025 at an annual rent of £78,000, fixed for the term.",
-      "explanation": "The valuation commentary gives Unit C's rent as £75,000 a year; the tenancy schedule and the valuation in Appendix 2 both use £78,000. The figure in the commentary is the one to correct, unless the schedule is wrong."
+      "section": "8.0 VALUATION REASONING",
+      "page": "10",
+      "original": "Quillfeather Living Limited holds the upper floors on a five-year lease from January 2025 at a fixed rent of £75,000 a year.",
+      "corrected": "Quillfeather Living Limited holds the upper floors on a five-year lease from January 2025 at a fixed rent of £78,000 a year.",
+      "explanation": "The valuation reasoning gives Unit C's rent as £75,000 a year; the tenancy schedule and the workings in Appendix B both use £78,000. The figure in section 8 is the one to correct, unless the schedule is wrong."
     },
     {
       "id": "lenderdemo-9",
       "severity": "critical",
       "category": "Consistency",
-      "section": "Appendix 2, Valuation",
-      "page": "",
-      "original": "Unit A (Ground Floor Retail), Mercer Convenience Stores Ltd: 35,800",
-      "corrected": "Unit A (Ground Floor Retail), Mercer Convenience Stores Ltd: 38,500",
-      "explanation": "The valuation in Appendix 2 capitalises £35,800 for Unit A; the tenancy schedule and the valuation commentary give the rent as £38,500. It appears two digits have been swapped. If £38,500 is right, the income valued is £2,700 a year too low. Please confirm which is correct.",
+      "section": "Appendix B, Valuation workings",
+      "page": "14",
+      "original": "Unit A (Ground Floor Retail), Brindlemoor Stores Ltd: 35,800",
+      "corrected": "Unit A (Ground Floor Retail), Brindlemoor Stores Ltd: 38,500",
+      "explanation": "The workings in Appendix B capitalise £35,800 for Unit A; the tenancy schedule and section 8 give the rent as £38,500. It appears two digits have been swapped. If £38,500 is right, the income valued is £2,700 a year too low. Please confirm which is correct.",
       "source": "schedule"
     },
     {
       "id": "lenderdemo-10",
       "severity": "warning",
       "category": "Consistency",
-      "section": "4.0 DESCRIPTION",
-      "page": "",
-      "original": "Unit B is currently trading as Kestrel Kitchen, a café with seating for approximately 30 covers.",
-      "corrected": "Unit B is currently trading as Kestrel Kitchen, a café with seating for approximately 30 covers.",
-      "explanation": "Unit B is described three ways: trading as Kestrel Kitchen in section 4, \"vacant, under offer\" beneath the accommodation schedule, and let on a lease not yet completed that starts after the valuation date in section 6. Which was the position at the valuation date? The income and the yield depend on it."
+      "section": "4.0 THE BUILDING",
+      "page": "7",
+      "original": "Unit B is trading as Teaselbrook Kitchen, a café with about 30 seats.",
+      "corrected": "Unit B is trading as Teaselbrook Kitchen, a café with about 30 seats.",
+      "explanation": "Unit B is described three ways: trading as Teaselbrook Kitchen in section 4, \"vacant, under offer\" beneath the accommodation schedule, and let on a lease not yet completed that starts after the valuation date in section 6. Which was the position at the valuation date? The income and the yield depend on it."
     },
     {
       "id": "lenderdemo-11",
       "severity": "warning",
       "category": "Consistency",
-      "section": "Tenancy schedule",
-      "page": "",
+      "section": "6.0 TITLE AND LEASES",
+      "page": "8",
       "original": "31/03/2026",
       "corrected": "31/03/2026",
       "explanation": "Unit D's lease expired on 31/03/2026, before the valuation date, and the report does not say whether the tenant is holding over or has a new lease. Which is it? The car park is valued as if let.",
@@ -125,51 +125,51 @@
       "id": "lenderdemo-12",
       "severity": "warning",
       "category": "Consistency",
-      "section": "Lender's summary",
-      "page": "",
-      "original": "Key Issues Requiring Clarification: None identified.",
-      "corrected": "Key Issues Requiring Clarification: None identified.",
-      "explanation": "The Key Issues box says \"None identified\", but the tenancy schedule shows Unit D's car park lease expired on 31/03/2026, six months before the valuation date. Should it be listed there?",
+      "section": "1.0 SUMMARY",
+      "page": "3",
+      "original": "Points to resolve before lending: None identified.",
+      "corrected": "Points to resolve before lending: None identified.",
+      "explanation": "The \"Points to resolve before lending\" box says \"None identified\", but the tenancy schedule shows Unit D's car park lease expired on 31/03/2026, six months before the valuation date. Should it be listed there?",
       "source": "schedule"
     },
     {
       "id": "lenderdemo-13",
       "severity": "warning",
       "category": "Compliance",
-      "section": "4.0 DESCRIPTION",
-      "page": "",
-      "original": "The Environment Agency's Long Term Flood Risk service identifies the Property as being within an area at high risk of flooding from surface water.",
-      "corrected": "The Environment Agency's Long Term Flood Risk service identifies the Property as being within an area at high risk of flooding from surface water.",
-      "explanation": "Section 4 records a high risk of surface water flooding, but the Executive Summary and the Key Issues box say nothing about it. A lender would expect it in both, with a comment on insurance."
+      "section": "4.0 THE BUILDING",
+      "page": "7",
+      "original": "The government's flood maps place the Property in an area at high risk of surface water flooding.",
+      "corrected": "The government's flood maps place the Property in an area at high risk of surface water flooding.",
+      "explanation": "Section 4 records a high risk of surface water flooding, but the Summary and its \"Points to resolve\" box say nothing about it. A lender would expect it in both, with a comment on insurance."
     },
     {
       "id": "lenderdemo-14",
       "severity": "warning",
       "category": "Compliance",
-      "section": "4.0 DESCRIPTION",
-      "page": "",
-      "original": "The Property is Grade II listed, being a former telephone exchange dating from 1934.",
-      "corrected": "The Property is Grade II listed, being a former telephone exchange dating from 1934.",
+      "section": "4.0 THE BUILDING",
+      "page": "7",
+      "original": "The building is listed Grade II. It opened in 1934 as a telephone exchange.",
+      "corrected": "The building is listed Grade II. It opened in 1934 as a telephone exchange.",
       "explanation": "The building is Grade II listed and its upper floors were converted to a 12-room HMO in 2023, but the report does not say whether listed building consent was granted for the conversion. Works without consent to a listed building are a criminal offence and can be enforced against any owner. Has consent been seen, or should it go to the lender's solicitors?"
     },
     {
       "id": "lenderdemo-15",
       "severity": "warning",
       "category": "Consistency",
-      "section": "10.0 VALUATIONS AND VALUATION METHODOLOGY",
-      "page": "",
-      "original": "We have adopted a Market Rent of £40,000 per annum for Unit A, equating to £19.93 per sq ft overall.",
-      "corrected": "We have adopted a Market Rent of £40,000 per annum for Unit A, equating to £19.93 per sq ft overall.",
+      "section": "9.0 VALUATION",
+      "page": "10",
+      "original": "For Unit A we have adopted a Market Rent of £40,000 per annum, or £19.93 per sq ft overall.",
+      "corrected": "For Unit A we have adopted a Market Rent of £40,000 per annum, or £19.93 per sq ft overall.",
       "explanation": "The adopted £19.93 per sq ft for Unit A is above every retail letting the report cites, which run from £14.50 to £17.25 per sq ft. What supports the step up?"
     },
     {
       "id": "lenderdemo-16",
       "severity": "warning",
       "category": "Consistency",
-      "section": "8.0 MARKET COMMENTARY",
-      "page": "",
-      "original": "14 Derngate, Northampton NN1 1TT | Sold: November 2026 | £1,850,000 | 7.95% NIY",
-      "corrected": "14 Derngate, Northampton NN1 1TT | Sold: November 2026 | £1,850,000 | 7.95% NIY",
+      "section": "7.0 MARKET EVIDENCE",
+      "page": "9",
+      "original": "14 Tanners Row, Kelderbridge KB1 1TT | Sold: November 2026 | £1,850,000 | 7.95% NIY",
+      "corrected": "14 Tanners Row, Kelderbridge KB1 1TT | Sold: November 2026 | £1,850,000 | 7.95% NIY",
       "explanation": "This sale is dated November 2026, after the valuation date of 30 September 2026 and the report date of 9 October 2026. Evidence that did not exist at the valuation date cannot support it. Is the date wrong, or should the comparable come out?"
     },
     {
@@ -177,27 +177,27 @@
       "severity": "warning",
       "category": "Consistency",
       "section": "3.0 LOCATION",
-      "page": "",
-      "original": "Westbury Court benefits from a prominent corner position opposite the main entrance to the retail park, with the A45 within half a mile.",
-      "corrected": "Westbury Court benefits from a prominent corner position opposite the main entrance to the retail park, with the A45 within half a mile.",
-      "explanation": "The location section describes Westbury Court, a retail park and the A45. None of them is the subject property, which is Kestrel House on Mercer Street. The paragraph looks carried over from another report."
+      "page": "6",
+      "original": "Westbury Court stands on a prominent corner opposite the main entrance to the retail park, within half a mile of the ring road.",
+      "corrected": "Westbury Court stands on a prominent corner opposite the main entrance to the retail park, within half a mile of the ring road.",
+      "explanation": "This paragraph describes Westbury Court, beside a retail park and a ring road. That is not the subject property, which is Kestrel House on Mercer Street in the town centre. It looks carried over from another report."
     },
     {
       "id": "lenderdemo-18",
       "severity": "warning",
       "category": "Consistency",
-      "section": "6.0 TENURE AND TENANCIES",
-      "page": "",
-      "original": "We have made status enquiries of Northgate Living Limited by way of a Creditsafe report, which details a credit score of 41 (moderate risk) as at 14/11/2026.",
-      "corrected": "We have made status enquiries of Northgate Living Limited by way of a Creditsafe report, which details a credit score of 41 (moderate risk) as at 14/11/2026.",
+      "section": "6.0 TITLE AND LEASES",
+      "page": "8",
+      "original": "A commercial credit report on Quillfeather Living Limited, dated 14/11/2026, gives a score of 41 out of 100 (moderate risk).",
+      "corrected": "A commercial credit report on Quillfeather Living Limited, dated 14/11/2026, gives a score of 41 out of 100 (moderate risk).",
       "explanation": "The credit report is dated 14/11/2026, after the valuation date (30 September 2026) and the report date (9 October 2026). The date is wrong, or the enquiry was made after the report was signed."
     },
     {
       "id": "lenderdemo-19",
       "severity": "warning",
       "category": "Consistency",
-      "section": "Accommodation",
-      "page": "",
+      "section": "4.0 THE BUILDING",
+      "page": "7",
       "original": "Total Net Internal Area: 697.30 7,405",
       "corrected": "Total Net Internal Area: 697.30 7,405",
       "explanation": "The accommodation schedule adds up to 7,505 sq ft, not the 7,405 sq ft stated. The stated total is 100 sq ft short. Please confirm which is correct.",
@@ -207,30 +207,30 @@
       "id": "lenderdemo-20",
       "severity": "suggestion",
       "category": "Grammar",
-      "section": "4.0 DESCRIPTION",
-      "page": "",
-      "original": "The Property is arranged over basement, ground and two upper floor, with the principle access from Mercer Street.",
-      "corrected": "The Property is arranged over basement, ground and two upper floors, with the principal access from Mercer Street.",
+      "section": "4.0 THE BUILDING",
+      "page": "7",
+      "original": "The Property has a basement, a ground floor and two upper floor, with the principle entrance on Mercer Street.",
+      "corrected": "The Property has a basement, a ground floor and two upper floors, with the principal entrance on Mercer Street.",
       "explanation": "\"floor\" should be \"floors\", and \"principle\" should be \"principal\"."
     },
     {
       "id": "lenderdemo-21",
       "severity": "suggestion",
       "category": "Grammar",
-      "section": "4.0 DESCRIPTION",
-      "page": "",
-      "original": "Unit A benefits from a return frontage to Kestrel Lane an a rear service door to the yard.",
-      "corrected": "Unit A benefits from a return frontage to Kestrel Lane and a rear service door to the yard.",
+      "section": "4.0 THE BUILDING",
+      "page": "7",
+      "original": "Unit A has a return frontage to Kestrel Lane an a rear service door to the yard.",
+      "corrected": "Unit A has a return frontage to Kestrel Lane and a rear service door to the yard.",
       "explanation": "\"an\" should be \"and\"."
     },
     {
       "id": "lenderdemo-22",
       "severity": "suggestion",
       "category": "Grammar",
-      "section": "5.0 PLANNING",
-      "page": "",
-      "original": "We have assumed that the units benefit from the necessary planing consents for their current uses.",
-      "corrected": "We have assumed that the units benefit from the necessary planning consents for their current uses.",
+      "section": "5.0 PLANNING AND CONSENTS",
+      "page": "7",
+      "original": "We have assumed that each unit has the planing consent it needs for its current use.",
+      "corrected": "We have assumed that each unit has the planning consent it needs for its current use.",
       "explanation": "\"planing\" should be \"planning\"."
     }
   ],
@@ -240,30 +240,30 @@
     "flagged": 5,
     "intro": "A tenancy schedule with 5 units was read. Each figure is checked against the other tables and the valuation. Anything flagged here is also in the audit findings below.",
     "subject": {
-      "address": "Kestrel House, 112-118 Mercer Street, Northampton, NN1 9ZZ",
+      "address": "Kestrel House, 112-118 Mercer Street, Kelderbridge, KB1 9ZZ",
       "valuationDate": "30 September 2026",
       "reportDate": "9 October 2026"
     },
     "unitColumn": "Tenancy",
     "widths": {
-      "first": "34%",
+      "first": "32%",
       "flags": "8%"
     },
     "columns": [
       {
         "key": "rent",
         "label": "Passing rent",
-        "width": "16%"
+        "width": "15%"
       },
       {
         "key": "expiry",
         "label": "Expiry",
-        "width": "14%"
+        "width": "16%"
       },
       {
         "key": "sqft",
         "label": "Sq ft",
-        "width": "12%"
+        "width": "13%"
       },
       {
         "key": "mr",
@@ -276,7 +276,7 @@
       {
         "key": "a",
         "label": "Unit A (Ground Floor Retail)",
-        "tenant": "Mercer Convenience Stores Limited",
+        "tenant": "Brindlemoor Stores Limited",
         "tenantBad": false,
         "cells": {
           "rent": {
@@ -304,7 +304,7 @@
           {
             "ok": false,
             "severity": "critical",
-            "text": "The valuation capitalises £35,800 for Unit A, not the £38,500 rent in the tenancy schedule.\nInconsistency located on Appendix 2, page 3.\nIt appears two digits have been swapped: £38,500 appears twice in the report and £35,800 once. Please confirm which is correct."
+            "text": "The valuation capitalises £35,800 for Unit A, not the £38,500 rent in the tenancy schedule.\nInconsistency located on Appendix B, page 14.\nIt appears two digits have been swapped: £38,500 appears twice in the report and £35,800 once. Please confirm which is correct."
           },
           {
             "ok": true,
@@ -325,7 +325,7 @@
         "sources": [
           {
             "label": "Tenancy schedule",
-            "text": "Mercer Convenience Stores Limited · £38,500 · from 24/06/2023 · to 23/06/2033 · break 24/06/2028 · reviews 5 yearly"
+            "text": "Brindlemoor Stores Limited · £38,500 · from 24/06/2023 · to 23/06/2033 · break 24/06/2028 · reviews 5 yearly"
           },
           {
             "label": "Accommodation",
@@ -370,7 +370,7 @@
       {
         "key": "b",
         "label": "Unit B (Ground Floor Café)",
-        "tenant": "Kestrel Kitchen Limited",
+        "tenant": "Teaselbrook Kitchen Limited",
         "tenantBad": false,
         "cells": {
           "rent": {
@@ -419,7 +419,7 @@
         "sources": [
           {
             "label": "Tenancy schedule",
-            "text": "Kestrel Kitchen Limited · £24,000 · from 01/11/2026 · to 31/10/2036 · reviews 5 yearly\nUnit B: lease in agreed form, not yet completed. We understand the tenant shares a director with the Borrower."
+            "text": "Teaselbrook Kitchen Limited · £24,000 · from 01/11/2026 · to 31/10/2036 · reviews 5 yearly\nUnit B: lease in agreed form, not yet completed. We understand the tenant shares a director with the Borrower."
           },
           {
             "label": "Accommodation",
@@ -460,7 +460,7 @@
       {
         "key": "c",
         "label": "Unit C (First and Second Floors, 12-room HMO)",
-        "tenant": "Northgate Living Limited",
+        "tenant": "Quillfeather Living Limited",
         "tenantBad": false,
         "cells": {
           "rent": {
@@ -510,7 +510,7 @@
         "sources": [
           {
             "label": "Tenancy schedule",
-            "text": "Northgate Living Limited · £78,000 · from 01/01/2025 · to 31/12/2029 · reviews N/A (fixed)"
+            "text": "Quillfeather Living Limited · £78,000 · from 01/01/2025 · to 31/12/2029 · reviews N/A (fixed)"
           },
           {
             "label": "Accommodation",
@@ -551,7 +551,7 @@
       {
         "key": "d",
         "label": "Unit D (Rear Yard and Car Park, 22 spaces)",
-        "tenant": "Parkway Lot Management Limited",
+        "tenant": "Hobberlane Parking Limited",
         "tenantBad": false,
         "cells": {
           "rent": {
@@ -576,7 +576,7 @@
           {
             "ok": false,
             "severity": "warning",
-            "text": "Unit D's lease expired on 31/03/2026, before the valuation date, and the report does not say whether the tenant is holding over or has a new lease. Which is it?\nInconsistency located on Tenancy Schedule, Section 6, Page 1."
+            "text": "Unit D's lease expired on 31/03/2026, before the valuation date, and the report does not say whether the tenant is holding over or has a new lease. Which is it?\nInconsistency located on the tenancy schedule, section 6, page 8."
           },
           {
             "ok": false,
@@ -597,7 +597,7 @@
         "sources": [
           {
             "label": "Tenancy schedule",
-            "text": "Parkway Lot Management Limited · £18,000 · from 01/04/2021 · to 31/03/2026 · reviews N/A"
+            "text": "Hobberlane Parking Limited · £18,000 · from 01/04/2021 · to 31/03/2026 · reviews N/A"
           },
           {
             "label": "Market Rent table",
@@ -633,7 +633,7 @@
       {
         "key": "e",
         "label": "Unit E (Roof Telecommunications Installation)",
-        "tenant": "Skyline Telecom Infrastructure Limited",
+        "tenant": "Larkmast Networks Limited",
         "tenantBad": false,
         "cells": {
           "rent": {
@@ -673,7 +673,7 @@
         "sources": [
           {
             "label": "Tenancy schedule",
-            "text": "Skyline Telecom Infrastructure Limited · £9,500 · from 15/09/2019 · to 14/09/2029 · reviews N/A"
+            "text": "Larkmast Networks Limited · £9,500 · from 15/09/2019 · to 14/09/2029 · reviews N/A"
           },
           {
             "label": "Market Rent table",
@@ -724,7 +724,7 @@
           "severity": null,
           "title": "Market Rent total",
           "recomputed": "£198,500",
-          "text": "The Market Rent table adds up to £198,500, as stated in section 1, section 10 and the valuation."
+          "text": "The Market Rent table adds up to £198,500, as stated in section 1, section 9 and the valuation."
         },
         {
           "ok": true,
@@ -738,7 +738,7 @@
           "severity": "warning",
           "title": "Floor area (sq ft) total",
           "recomputed": "7,505 sq ft",
-          "text": "The accommodation schedule adds up to 7,505 sq ft, not the 7,405 sq ft stated.\nInconsistency located on Section 4, page 1.\nThe stated total is 100 sq ft short. Please confirm which is correct."
+          "text": "The accommodation schedule adds up to 7,505 sq ft, not the 7,405 sq ft stated.\nInconsistency located on section 4, page 7.\nThe stated total is 100 sq ft short. Please confirm which is correct."
         },
         {
           "ok": true,
@@ -794,7 +794,7 @@
           "severity": "critical",
           "title": "Market Value",
           "recomputed": null,
-          "text": "The Market Value is £1,850,000 in the summary, but £1,750,000 in the signed valuation statement.\nInconsistency located on Section 10, page 1.\nA £100,000 difference: the signed figure looks left over from an earlier draft. Please confirm which is correct."
+          "text": "The Market Value is £1,850,000 in the summary, but £1,750,000 in the signed valuation statement.\nInconsistency located on section 9, page 11.\nA £100,000 difference: the signed figure looks left over from an earlier draft. Please confirm which is correct."
         },
         {
           "ok": true,
@@ -806,23 +806,23 @@
         {
           "ok": false,
           "severity": "warning",
-          "title": "Issues box",
+          "title": "Points to resolve box",
           "recomputed": null,
-          "text": "\"Key Issues Requiring Clarification\" says None identified, but Unit D's lease expired on 31/03/2026. Should it be listed there?\nInconsistency located on Section 1, page 1."
+          "text": "\"Points to resolve before lending\" says None identified, but Unit D's lease expired on 31/03/2026. Should it be listed there?\nInconsistency located on section 1, page 3."
         },
         {
           "ok": true,
           "severity": null,
           "title": "Market Rent throughout",
           "recomputed": null,
-          "text": "£198,500 in 3 places."
+          "text": "£198,500 in 2 places."
         },
         {
           "ok": true,
           "severity": null,
           "title": "Passing rent throughout",
           "recomputed": null,
-          "text": "£168,000 in 2 places."
+          "text": "£168,000 in 3 places."
         }
       ]
     }
@@ -847,7 +847,7 @@
         "severity": "required",
         "status": "present",
         "quote": "A. Valuer MRICS, RICS Registered Valuer",
-        "location": "Section 12 SIGNATURE",
+        "location": "Section 11",
         "standardSays": "The report must include the signature of the individual responsible for the valuation assignment."
       },
       {
@@ -858,7 +858,7 @@
         "severity": "required",
         "status": "present",
         "quote": "A. Valuer MRICS, RICS Registered Valuer",
-        "location": "Section 12 SIGNATURE",
+        "location": "Section 11",
         "standardSays": "In all cases the signatory's professional designation (for example MRICS) must be made clear."
       },
       {
@@ -868,7 +868,7 @@
         "heading": "(a) Identification and status of the responsible valuer",
         "severity": "required",
         "status": "present",
-        "quote": "We confirm that the valuer has acted with objectivity and has the knowledge, skills and understanding to undertake the valuation competently.",
+        "quote": "The valuer has acted objectively and without bias, and is competent to carry out this valuation.",
         "location": "Section 2.4",
         "standardSays": "A statement confirming that the valuer is in a position to provide an objective and unbiased valuation, and is competent to undertake the valuation assignment."
       },
@@ -879,7 +879,7 @@
         "heading": "(a) Identification and status of the responsible valuer",
         "severity": "required",
         "status": "present",
-        "quote": "Example Firm LLP valued the Property for a previous lender in March 2025. We do not consider that this gives rise to a conflict of interest.",
+        "quote": "Example Firm LLP valued the Property for another lender in March 2025. We do not regard that as a conflict of interest.",
         "location": "Section 2.5",
         "standardSays": "Where there has not been any other material involvement, a statement to that effect must be made in the valuation report."
       },
@@ -890,7 +890,7 @@
         "heading": "(a) Identification and status of the responsible valuer",
         "severity": "advisory",
         "status": "present",
-        "quote": "The valuer has sufficient current local and national knowledge of the particular market to undertake the valuation competently.",
+        "quote": "The valuer knows the Kelderbridge market and the wider regional market, and has the skills this valuation needs.",
         "location": "Section 2.4",
         "standardSays": "A statement should be made that the valuer and/or the valuer's firm has sufficient current local, national and international (as appropriate) knowledge of the particular market, and the skills and understanding to undertake the valuation competently."
       },
@@ -901,7 +901,7 @@
         "heading": "(b) Identification of the client and any other intended users",
         "severity": "required",
         "status": "present",
-        "quote": "This report is addressed to Example Lender Limited and may be relied upon by it and its successors in title.",
+        "quote": "This report is addressed to Example Lender Limited. Anyone who takes a transfer of the loan may also rely on it.",
         "location": "Section 2.1",
         "standardSays": "The report must be addressed to the client. The source of the instructions and the identity of the client must be stated, if different from the addressee. Other known users of the report are to be named."
       },
@@ -912,7 +912,7 @@
         "heading": "(c) Purpose of the valuation",
         "severity": "required",
         "status": "present",
-        "quote": "The valuation is required for secured lending purposes, in connection with a proposed loan secured on the Property.",
+        "quote": "The valuation is needed for secured lending: Example Lender Limited is considering a loan secured on the Property.",
         "location": "Section 2.2",
         "standardSays": "The purpose of the valuation assignment must be clearly stated."
       },
@@ -923,7 +923,7 @@
         "heading": "(d) Identification of the asset(s) or liability(ies) valued",
         "severity": "required",
         "status": "present",
-        "quote": "We have valued the freehold interest in the Property, subject to and with the benefit of the occupational leases.",
+        "quote": "The interest valued is the freehold, subject to the leases set out in section 6.",
         "location": "Section 2.3",
         "standardSays": "The asset or liability must be clearly identified, distinguishing the asset itself from the interest or right of use in it. The legal interest should be stated."
       },
@@ -934,7 +934,7 @@
         "heading": "(e) Basis(es) of value adopted",
         "severity": "required",
         "status": "present",
-        "quote": "Market Value: the estimated amount for which an asset or liability should exchange on the valuation date between a willing buyer and a willing seller in an arm's length transaction.",
+        "quote": "The estimated amount for which an asset or liability should exchange on the valuation date between a willing buyer and a willing seller in an arm's length transaction, after proper marketing and where the parties had each acted knowledgeably, prudently and without compulsion.",
         "location": "Section 2.6",
         "standardSays": "The basis of value, together with its definition, must be stated in full in the report."
       },
@@ -945,7 +945,7 @@
         "heading": "(f) Valuation date",
         "severity": "required",
         "status": "present",
-        "quote": "Valuation Date: 30th September 2026",
+        "quote": "Valuation date: 30 September 2026",
         "location": "Section 1",
         "standardSays": "The valuation date must be stated."
       },
@@ -956,7 +956,7 @@
         "heading": "(f) Valuation date",
         "severity": "required",
         "status": "present",
-        "quote": "Date of inspection: 24 September 2026. Valuation date: 30 September 2026. Date of report: 9 October 2026.",
+        "quote": "Inspected on 24 September 2026. Valued as at 30 September 2026. Report issued on 9 October 2026.",
         "location": "Section 2.7",
         "standardSays": "Where the valuation date, the date of inspection and the date of the report differ, these dates must be clearly distinguished in the report."
       },
@@ -967,7 +967,7 @@
         "heading": "(g) Extent of investigation",
         "severity": "required",
         "status": "present",
-        "quote": "We inspected the common parts, both ground floor units and four of the 12 rooms on the upper floors. The roof was not accessed.",
+        "quote": "We saw the common parts, both ground floor units and four of the 12 rooms upstairs. We could not get onto the roof.",
         "location": "Section 2.8",
         "standardSays": "The report must record the date and extent of any inspection, including reference to any part of the property to which access was not possible."
       },
@@ -979,7 +979,7 @@
         "severity": "required",
         "status": "present",
         "quote": "Tenancy schedule – provided",
-        "location": "Section 2 Sources of Information",
+        "location": "Section 2, What we relied on",
         "standardSays": "The nature and source of the information relied on and the extent of any steps taken to verify that information must be disclosed."
       },
       {
@@ -998,8 +998,8 @@
         "heading": "(i) Assumptions and special assumptions",
         "severity": "required",
         "status": "present",
-        "quote": "Where a lease incorporates a break option, we have assumed that the tenant exercises their option.",
-        "location": "Section 10",
+        "quote": "Where a lease has a break option, we have assumed the tenant uses it at the first opportunity.",
+        "location": "Section 9",
         "standardSays": "All assumptions and any special assumptions must be set out in the report in full, together with any reservations, and a statement that they have been agreed with the client."
       },
       {
@@ -1019,7 +1019,7 @@
         "heading": "(j) Restrictions on use, distribution and publication of the report",
         "severity": "required",
         "status": "present",
-        "quote": "This report is for the use of the addressee only and for the purpose stated. No responsibility is accepted to any third party.",
+        "quote": "Only those named in 2.1 may rely on this report, and only for the purpose in 2.2. It may not be published without our written consent.",
         "location": "Section 2.9",
         "standardSays": "The valuer must state the permitted use, distribution and publication of the valuation."
       },
@@ -1030,7 +1030,7 @@
         "heading": "(k) Confirmation that the valuation has been undertaken in accordance with IVS and/or RICS Red Book Global Standards",
         "severity": "required",
         "status": "present",
-        "quote": "The valuation has been undertaken in accordance with the RICS Valuation – Global Standards, effective from 31 January 2025.",
+        "quote": "We have carried out this valuation in accordance with the RICS Valuation – Global Standards (the Red Book), effective from 31 January 2025.",
         "location": "Section 2.10",
         "standardSays": "The valuer should provide confirmation that the valuation has been undertaken in accordance with IVS and/or the RICS Valuation – Global Standards, which incorporate IVS, and (where applicable) the relevant RICS national or jurisdictional supplement. (RICS words this one as 'should', not 'must' — but its absence is a defect on any lender panel, so it is treated as required here.)"
       },
@@ -1041,8 +1041,8 @@
         "heading": "(l) Valuation approach and reasoning, including any valuation method(s) and complex or proprietary model(s) used",
         "severity": "required",
         "status": "present",
-        "quote": "We have adopted the investment method, capitalising the contracted income to the lease events and the Market Rent thereafter.",
-        "location": "Section 10",
+        "quote": "We have used the investment method: the contracted rents are capitalised up to each lease event, and the Market Rent after it.",
+        "location": "Section 9",
         "standardSays": "The report must make reference to the approach(es) adopted, the method(s) and model(s) applied, key inputs used and the principal reasons for the conclusions reached."
       },
       {
@@ -1053,7 +1053,7 @@
         "severity": "required",
         "status": "present",
         "quote": "£1,750,000 (One Million, Seven Hundred and Fifty Thousand Pounds)",
-        "location": "Section 10",
+        "location": "Section 9",
         "standardSays": "In the main body of the report, the opinion of value must be provided in words, as well as in figures."
       },
       {
@@ -1063,7 +1063,7 @@
         "heading": "(n) Date of the valuation report",
         "severity": "required",
         "status": "present",
-        "quote": "DATE OF REPORT: 9 OCTOBER 2026",
+        "quote": "Report issued 9 October 2026",
         "location": "Cover",
         "standardSays": "The date on which the report is issued must be included."
       },
@@ -1084,7 +1084,7 @@
         "heading": "(p) A statement setting out any limitations on liability that have been agreed",
         "severity": "advisory",
         "status": "present",
-        "quote": "Our liability is limited as set out in our terms of engagement at Appendix 1.",
+        "quote": "Our liability is capped, on the terms in Appendix A.",
         "location": "Section 2.9",
         "standardSays": "A statement setting out any limitations on liability that have been agreed."
       },
@@ -1095,7 +1095,7 @@
         "heading": "(q) Significant environmental, social and governance (ESG) factors used and considered",
         "severity": "advisory",
         "status": "present",
-        "quote": "The Environment Agency's Long Term Flood Risk service identifies the Property as being within an area at high risk of flooding from surface water.",
+        "quote": "The government's flood maps place the Property in an area at high risk of surface water flooding.",
         "location": "Section 4",
         "standardSays": "Valuers must identify, report and document the consideration of significant ESG factors and any impact on the valuation conclusion and/or rationale."
       },

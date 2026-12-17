@@ -26,9 +26,7 @@ import React, { useState } from "react";
  * load only the schedule panel is open (Harry, 6 Nov 2026).
  *
  * The data (example-comparables.json) is invented for the Kestrel House
- * example: every address, figure and register record is made up, apart from
- * 14 Derngate, which is the comparable the example's own findings already
- * cite. It is in the shape the app's comparables code produces.
+ * example: every address, figure and register record is made up. It is in the shape the app's comparables code produces.
  */
 
 // ── Types (the app's services/comparables/types.ts, the parts drawn here) ──
